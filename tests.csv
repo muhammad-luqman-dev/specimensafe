@@ -1,0 +1,13 @@
+test_id,test_name,tube,tube_color,aliases
+CBC,CBC,EDTA Tube,#7B3FA0,complete blood count;cbc;blood complete;haemogram;hemogram
+HBA1C,HbA1c,EDTA Tube,#7B3FA0,hba1c;glycosylated hemoglobin;glycated hemoglobin;a1c
+BG,Blood Group,EDTA Tube,#7B3FA0,blood group;blood grouping;abo
+TROP,Troponin I,Serum Tube (SST),#D4A017,troponin;trop i;trop-i;trop
+CKMB,CK-MB,Serum Tube (SST),#D4A017,ck-mb;ckmb;ck mb;creatine kinase mb
+LIPID,Lipid Profile,Serum Tube (SST),#D4A017,lipid profile;lipids;cholesterol;lipid panel
+LFT,LFT,Serum Tube (SST),#D4A017,lft;liver function;liver profile
+RFT,RFT (Urea/Creatinine),Serum Tube (SST),#D4A017,rft;renal function;kidney function;urea;creatinine;s. creatinine
+ELEC,Electrolytes,Serum Tube (SST),#D4A017,electrolytes;sodium potassium;na k;serum electrolytes;s. electrolytes
+PTINR,PT/INR,Citrate Tube,#3A7BD5,pt/inr;pt inr;prothrombin time;inr;pt
+BSR,Blood Sugar Random,Fluoride Tube,#6B6B6B,blood sugar;random sugar;rbs;bsr;glucose random
+BSF,Blood Sugar Fasting,Fluoride Tube,#6B6B6B,fasting sugar;fbs;bsf;glucose fasting

@@ -1,0 +1,6 @@
+streamlit>=1.50
+pillow>=10.1
+python-barcode>=0.15
+pyzbar>=0.1.9
+groq>=0.11
+pandas
