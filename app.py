@@ -65,8 +65,8 @@ def run_suggest(code):
             ss[f"tests_{code}"] = ids
             ss.suggest_msg = ("success", f"AI suggested {len(ids)} test(s). Please check them against the prescription.")
             return
-        except Exception:
-            ss.suggest_msg = ("warning", "AI is busy or unavailable, so offline matching was used. Please check the tests.")
+                except Exception as e:
+            ss.suggest_msg = ("warning", f"AI error: {type(e).__name__}: {str(e)[:200]}. Offline matching was used.")
     else:
         ss.suggest_msg = ("info", "No AI key set, so offline matching was used. Please check the tests.")
     ss[f"tests_{code}"] = core.suggest_keyword(text)
