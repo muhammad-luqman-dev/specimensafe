@@ -14,8 +14,8 @@ st.set_page_config(page_title="SpecimenSafe", page_icon="🩸", layout="centered
 def secret(name, default=""):
     try:
         return st.secrets[name]
-            except Exception as e:
-            ss.suggest_msg = ("warning", f"AI error: {type(e).__name__}: {str(e)[:200]}. Offline matching was used.")
+    except Exception:
+        return os.environ.get(name, default)
 
 
 GROQ_KEY = secret("GROQ_API_KEY")
