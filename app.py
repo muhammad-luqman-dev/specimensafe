@@ -83,7 +83,7 @@ with st.sidebar:
     st.write("**Database:** " + ("✅ Hospital DB (remote)" if DB_SOURCE == "remote" else "⚪ Local demo copy"))
     st.write("**AI helper:** " + ("✅ Groq connected" if GROQ_KEY else "⚪ Offline matching (no key set)"))
     st.write("**Privacy:** demo data only. Only prescription text (never names) goes to the AI.")
-    st.button("🔄 Next patient", on_click=new_patient, width="stretch")
+    st.button("➕ New patient", on_click=new_patient, width="stretch")
 
 # ---------- step 1: scan ----------
 st.subheader("1 · Scan the patient barcode")
