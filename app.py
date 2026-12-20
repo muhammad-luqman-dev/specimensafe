@@ -127,7 +127,7 @@ else:
         c1.metric("Age", patient["age"])
         c2.metric("Gender", patient["gender"])
         c3.metric("Patient ID", patient["barcode"])
-    verified = st.checkbox("✅ I checked the name and age with the patient or attendant",
+    verified = st.checkbox("I checked the name and age with the patient or attendant",
                            key=f"verified_{code}")
 
     # ---------- step 3: tests ----------
