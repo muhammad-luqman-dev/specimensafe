@@ -26,6 +26,7 @@ ss.setdefault("code", "")
 ss.setdefault("log", [])
 ss.setdefault("last_image", None)
 ss.setdefault("suggest_msg", None)
+ss.setdefault("scan_n", 0)
 
 HOSPITAL_DB_URL = secret("HOSPITAL_DB_URL")
 
@@ -51,7 +52,7 @@ def set_code(code):
 def new_patient():
     ss.code = ""
     ss.suggest_msg = None
-    ss.last_image = None
+    ss.scan_n += 1  # new keys give a fresh, empty camera / upload box
 
 
 def run_suggest(code):
@@ -95,8 +96,8 @@ if method.startswith("⌨️"):
         if st.form_submit_button("Search patient", width="stretch"):
             set_code(typed)
 else:
-    img_file = (st.camera_input("Point the camera at the barcode slip")
-                if method.startswith("📷") else st.file_uploader("Barcode photo", type=["png", "jpg", "jpeg"]))
+    img_file = (st.camera_input("Point the camera at the barcode slip", key=f"cam_{ss.scan_n}")
+                if method.startswith("📷") else st.file_uploader("Barcode photo", type=["png", "jpg", "jpeg"], key=f"up_{ss.scan_n}"))
     if img_file is not None:
         data = img_file.getvalue()
         if ss.last_image != hash(data):
